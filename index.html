@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hood Roleplay Chicago wiki</title>
+<meta name="claude:search" content="A player guide for the Roblox game Hood Roleplay Chicago Illinois. Search every gun with its damage, magazine, fire rate and where to get it, work out shots to kill with a damage calculator, and read up on attachments, vests, jobs, hustles and things to do. Dark night-city look with a Chicago skyline, like a game wiki or field manual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111214;--band:#17191d;--card:#1e2126;--line:#2e333a;--ink:#ece6d8;--dim:#a39c8e;--red:#d3262c;--blue:#57b8e8;--gold:#e8b23a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1.05;margin:0 0 .4em;font-weight:900}
+h1{font-size:clamp(40px,7vw,72px)}
+h2{font-size:clamp(32px,4.5vw,48px)}
+h3{font-size:24px;font-weight:700}
+p{margin:0 0 .9em;max-width:70ch}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band>*{max-width:1240px;margin-inline:auto}
+.alt{background:var(--band)}
+.lead{font-size:18px;color:var(--dim)}
+.scroll,pre{overflow-x:auto}
+nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:4px;padding:10px max(5vw,16px);background:#0b0c0ecc;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:10px 14px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--card)}
+.hero{position:relative;background:linear-gradient(#0a0c12,#1a1d29 70%,#111214);padding-top:clamp(24px,4vw,48px)}
+.hero .txt{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);position:relative;z-index:1}
+.hero svg{display:block;width:100%;height:clamp(220px,40vw,420px);margin-top:-30px}
+.stars{display:flex;gap:10px;margin-bottom:14px}
+.stars svg{width:22px;height:22px;margin:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{margin-bottom:.3em}
+.card p{color:var(--dim);margin:0 0 .5em;font-size:15px}
+.pay{color:var(--gold);font-weight:700}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:#2a2e35;color:var(--ink);margin:0 4px 4px 0}
+.tag.r{background:#3a1416;color:#ff8b8f}
+.tag.b{background:#11303f;color:#9ad8f5}
+.tag.g{background:#3a2d10;color:#f3cf7c}
+.big{font-family:"Big Shoulders Display",Impact,sans-serif;font-size:clamp(40px,6vw,64px);font-weight:900;line-height:1;color:var(--red)}
+.calc{display:grid;gap:20px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+@media(max-width:820px){.calc{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 6px;color:var(--dim)}
+input,select,button{font:inherit;font-size:16px;color:var(--ink);background:#101215;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 12px;width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,th:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+button{cursor:pointer;width:auto;background:var(--card);font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{flex:1 1 auto}
+.seg button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chips button[aria-pressed=true]{background:var(--ink);color:#111;border-color:var(--ink)}
+.row2{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.out{background:#0c0d10;border:1px solid var(--line);border-radius:12px;padding:20px}
+.stat{display:flex;flex-wrap:wrap;gap:20px 32px;margin:8px 0 16px}
+.stat div span{display:block;font-size:13px;color:var(--dim)}
+.stat div b{font-family:"Big Shoulders Display",Impact,sans-serif;font-size:36px;line-height:1}
+.hpbar{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.hp{display:grid;grid-template-columns:4.5em minmax(0,1fr) 3.5em;gap:8px;align-items:center;font-size:14px}
+.hp i{display:block;height:14px;border-radius:4px;background:linear-gradient(90deg,var(--red),#ff6b5e)}
+.hp .t{background:#24272d;border-radius:4px;overflow:hidden}
+.hp .v{height:14px;background:var(--blue);border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--dim);font-weight:600;white-space:nowrap;cursor:pointer;user-select:none}
+th[aria-sort=ascending]::after{content:" ▲"}th[aria-sort=descending]::after{content:" ▼"}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#1b1e23}
+.tblwrap{max-height:640px;overflow:auto;border:1px solid var(--line);border-radius:12px}
+.tblwrap thead th{position:sticky;top:0;background:var(--band);z-index:1}
+.note{font-size:14px;color:var(--dim)}
+.bars{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.bar div{background:#24272d;border-radius:4px;height:22px;position:relative}
+.bar div i{position:absolute;inset:0 auto 0 0;background:var(--gold);border-radius:4px}
+.bar div em{position:absolute;left:8px;top:1px;font-style:normal;font-weight:700;color:#111;font-size:13px;white-space:nowrap}
+.steps{counter-reset:s;display:grid;gap:10px;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;padding-left:44px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;display:grid;place-items:center}
+ul.plain{margin:0;padding-left:1.1em}
+ul.plain li{margin-bottom:.35em}
+footer{color:var(--dim);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--dim)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* wiki shell */
+.wk{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow:auto;background:#0b0c0e;border-right:1px solid var(--line);padding:18px 14px}
+.side .logo{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;font-size:26px;line-height:1;color:var(--ink);text-decoration:none;display:block;margin:4px 6px 16px}
+.side .logo span{color:var(--red)}
+.side h4{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:18px 8px 6px}
+.side a.pg{display:flex;align-items:center;min-height:40px;padding:6px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600}
+.side a.pg:hover{background:var(--card)}
+.side a.pg[aria-current=page]{background:var(--red);color:#fff}
+.srch{position:relative}
+.srch input{padding-left:36px}
+.srch svg{position:absolute;left:11px;top:13px;width:16px;height:16px;fill:var(--dim)}
+#results{display:none;flex-direction:column;gap:2px;margin-top:8px}
+#results.on{display:flex}
+#results a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;background:var(--band)}
+#results a:hover,#results a:focus-visible{background:var(--card)}
+#results a small{display:block;color:var(--dim);font-size:12px}
+#results p{font-size:14px;color:var(--dim);margin:6px 8px}
+.content>section,.content>.page{display:none}
+.content>section.show,.content>.page.show{display:block}
+.crumb{font-size:13px;color:var(--dim);padding:14px max(5vw,16px) 0}
+.crumb a{color:var(--dim)}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink);background:var(--card)}
+.pager a small{display:block;color:var(--dim);font-size:12px}
+.pager a.nx{text-align:right}
+mark{background:var(--gold);color:#111;border-radius:3px;padding:0 2px}
+.flash{animation:fl 1.6s ease-out}
+@keyframes fl{0%{box-shadow:0 0 0 3px var(--gold)}100%{box-shadow:0 0 0 0 transparent}}
+.menu{display:none}
+@media(max-width:900px){.wk{grid-template-columns:minmax(0,1fr)}.side{position:fixed;inset:0 auto 0 0;width:min(86vw,300px);z-index:20;transform:translateX(-100%);transition:transform .2s}.side.open{transform:none}
+.menu{display:flex;position:sticky;top:0;z-index:15;align-items:center;gap:10px;padding:8px 12px;background:#0b0c0ecc;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.menu button{width:auto}.menu b{font-family:"Big Shoulders Display",Impact,sans-serif;font-size:22px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<div class="menu"><button type="button" id="menuBtn" aria-expanded="false" aria-controls="side">Menu</button><b>Chicago wiki</b></div>
+<div class="wk">
+<aside class="side" id="side" aria-label="Wiki pages">
+  <a class="logo" href="#home">Hood RP<br><span>Chicago</span> wiki</a>
+  <div class="srch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 015.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1110 3zm0 2a5 5 0 100 10 5 5 0 000-10z"/></svg>
+  <label for="wq" style="position:absolute;left:-9999px">Search the wiki</label><input id="wq" type="search" placeholder="Search the wiki" autocomplete="off"></div>
+  <div id="results" role="region" aria-live="polite" aria-label="Search results"></div>
+  <nav aria-label="Pages"><h4>Start</h4><a class="pg" href="#home" data-p="home">Home</a><h4>Guns</h4><a class="pg" href="#guns" data-p="guns">Every gun</a><a class="pg" href="#calculator" data-p="calculator">Damage calculator</a><a class="pg" href="#damage" data-p="damage">How damage works</a><a class="pg" href="#attachments" data-p="attachments">Attachments</a><a class="pg" href="#where" data-p="where">Where to get guns</a><a class="pg" href="#vests" data-p="vests">Vests and health</a><h4>Money</h4><a class="pg" href="#jobs" data-p="jobs">Jobs</a><a class="pg" href="#hustles" data-p="hustles">Hustles</a><a class="pg" href="#heists" data-p="heists">Heists</a><h4>City</h4><a class="pg" href="#todo" data-p="todo">Things to do</a><a class="pg" href="#court" data-p="court">Court and jail</a><a class="pg" href="#passes" data-p="passes">Game passes</a></nav>
+</aside>
+<main class="content" id="content">
+<div class="page" id="home">
+<header class="hero">
+  <div class="txt">
+    <div class="stars" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 1l2.6 6.5 6.9-1-4.3 5.5 4.3 5.5-6.9-1L12 23l-2.6-6.5-6.9 1L6.8 12 2.5 6.5l6.9 1z" fill="#d3262c"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 1l2.6 6.5 6.9-1-4.3 5.5 4.3 5.5-6.9-1L12 23l-2.6-6.5-6.9 1L6.8 12 2.5 6.5l6.9 1z" fill="#d3262c"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 1l2.6 6.5 6.9-1-4.3 5.5 4.3 5.5-6.9-1L12 23l-2.6-6.5-6.9 1L6.8 12 2.5 6.5l6.9 1z" fill="#d3262c"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 1l2.6 6.5 6.9-1-4.3 5.5 4.3 5.5-6.9-1L12 23l-2.6-6.5-6.9 1L6.8 12 2.5 6.5l6.9 1z" fill="#d3262c"/></svg>
+    </div>
+    <h1>Hood Roleplay Chicago wiki</h1>
+    <p class="lead">Every gun and what it does, how damage really works, where to get strapped, how to get paid, and what else there is to do in the city.</p>
+  </div>
+  <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Chicago skyline at night with an L train crossing in front">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0c12" stop-opacity="0"/><stop offset="1" stop-color="#2a2236"/></linearGradient>
+      <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3040"/><stop offset="1" stop-color="#1e2230"/></linearGradient>
+      <linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#191c26"/><stop offset="1" stop-color="#121419"/></linearGradient>
+      <pattern id="win" width="14" height="18" patternUnits="userSpaceOnUse"><rect x="3" y="4" width="5" height="7" fill="#e8b23a" opacity=".55"/></pattern>
+      <pattern id="win2" width="18" height="22" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="6" height="9" fill="#f0d79a" opacity=".35"/></pattern>
+    </defs>
+    <rect width="1200" height="420" fill="url(#sky)"/>
+    <circle cx="1010" cy="70" r="30" fill="#ece6d8" opacity=".9"/>
+    <circle cx="1022" cy="62" r="28" fill="#1c1e2a" opacity=".55"/>
+    <g fill="url(#far)">
+      <rect x="20" y="210" width="70" height="210"/><rect x="100" y="170" width="55" height="250"/><rect x="165" y="230" width="80" height="190"/>
+      <rect x="590" y="190" width="60" height="230"/><rect x="660" y="150" width="70" height="270"/><rect x="900" y="200" width="90" height="220"/><rect x="1000" y="160" width="60" height="260"/><rect x="1070" y="220" width="110" height="200"/>
+    </g>
+    <g>
+      <path d="M300 420V120h30V70h40v50h30V40h50v80h30v300z" fill="url(#near)"/>
+      <rect x="352" y="20" width="4" height="50" fill="#3a3f4f"/><rect x="452" y="0" width="4" height="40" fill="#3a3f4f"/>
+      <circle cx="454" cy="2" r="3" fill="#d3262c"/><circle cx="354" cy="20" r="3" fill="#d3262c"/>
+      <rect x="306" y="130" width="174" height="290" fill="url(#win)"/>
+      <path d="M520 420V160l45-40 45 40v260z" fill="url(#near)"/>
+      <rect x="528" y="170" width="74" height="250" fill="url(#win2)"/>
+      <rect x="760" y="110" width="80" height="310" fill="url(#near)"/>
+      <rect x="770" y="80" width="60" height="30" fill="url(#near)"/>
+      <rect x="797" y="40" width="6" height="40" fill="#3a3f4f"/><circle cx="800" cy="40" r="3" fill="#d3262c"/>
+      <rect x="766" y="120" width="70" height="300" fill="url(#win)"/>
+      <rect x="230" y="200" width="60" height="220" fill="url(#near)"/><rect x="236" y="210" width="50" height="210" fill="url(#win2)"/>
+      <rect x="850" y="230" width="60" height="190" fill="url(#near)"/><rect x="856" y="238" width="50" height="180" fill="url(#win2)"/>
+    </g>
+    <g fill="#0b0c0f">
+      <rect x="0" y="318" width="1200" height="14"/>
+      <rect x="0" y="332" width="1200" height="4" fill="#24272e"/>
+      <g id="post"><rect x="40" y="332" width="10" height="90"/><path d="M30 336h30l-15 18z"/></g>
+      <use href="#post" x="200"/><use href="#post" x="400"/><use href="#post" x="600"/><use href="#post" x="800"/><use href="#post" x="1000"/>
+      <rect x="0" y="400" width="1200" height="20"/>
+    </g>
+    <g>
+      <rect x="150" y="270" width="250" height="48" rx="6" fill="#9aa3ad"/>
+      <rect x="150" y="270" width="250" height="10" rx="4" fill="#c7ced6"/>
+      <rect x="150" y="306" width="250" height="5" fill="#d3262c"/>
+      <rect x="410" y="270" width="250" height="48" rx="6" fill="#9aa3ad"/>
+      <rect x="410" y="270" width="250" height="10" rx="4" fill="#c7ced6"/>
+      <rect x="410" y="306" width="250" height="5" fill="#d3262c"/>
+      <g fill="#f3d48a"><rect x="165" y="284" width="30" height="16" rx="2"/><rect x="205" y="284" width="30" height="16" rx="2"/><rect x="255" y="284" width="30" height="16" rx="2"/><rect x="305" y="284" width="30" height="16" rx="2"/><rect x="355" y="284" width="30" height="16" rx="2"/><rect x="425" y="284" width="30" height="16" rx="2"/><rect x="465" y="284" width="30" height="16" rx="2"/><rect x="515" y="284" width="30" height="16" rx="2"/><rect x="565" y="284" width="30" height="16" rx="2"/><rect x="615" y="284" width="30" height="16" rx="2"/></g>
+      <rect x="400" y="290" width="10" height="6" fill="#5c636c"/>
+    </g>
+  </svg>
+</header>
+<section class="band" style="display:block">
+  <div>
+    <h2>Welcome to the city</h2>
+    <p class="lead">This wiki covers Hood Roleplay Chicago Illinois: every gun with its real numbers, how to make money, the heists Ramón sets up, the court, and everything else to do. Search for anything with the box in the menu, or press / on a keyboard.</p>
+    <div class="grid" id="homeCards"></div>
+  </div>
+</section>
+</div>
+
+
+<section class="band" id="guns">
+  <div>
+    <h2>Every gun you can get</h2>
+    <p>The guns that are sold somewhere in the city, with their real stats from the game. Damage is the base number for each body part before the multipliers below. Click a gun to load it into the damage calculator.</p>
+    <div class="row2">
+      <div><label for="q">Search guns</label><input id="q" type="search" placeholder="Glock, Drako, 5.56…" autocomplete="off"></div>
+      <div><label for="src">Where from</label>
+        <select id="src"><option value="">Anywhere</option><option value="H">Hank's Guns (permit)</option><option value="D">Dreadhead (revolvers)</option><option value="P">3D printer</option><option value="F">Faction black market</option><option value="C">Police armory</option></select></div>
+    </div>
+    <div class="chips" id="kinds" role="group" aria-label="Gun type"></div>
+    <p class="note" id="count"></p>
+    <div class="tblwrap">
+      <table id="gtable">
+        <thead><tr>
+          <th data-k="0" tabindex="0">Gun</th><th data-k="9" tabindex="0">Type</th><th data-k="8" tabindex="0">Caliber</th><th data-k="1" tabindex="0">Head</th><th data-k="2" tabindex="0">Torso</th><th data-k="3" tabindex="0">Limbs</th><th data-k="4" tabindex="0">Mag</th><th data-k="5" tabindex="0">Shots/min</th><th data-k="7" tabindex="0">Range</th><th data-k="10" tabindex="0">Where</th>
+        </tr></thead>
+        <tbody id="gbody"></tbody>
+      </table>
+    </div>
+    <p class="note">Shots per minute is how fast you can pull the trigger. Range is how far a bullet counts, in studs. Shotgun numbers are per pellet. "Auto" means it fires full auto with no attachment.</p>
+  </div>
+</section>
+
+<section class="band alt" id="calculator">
+  <div>
+    <h2>Damage calculator</h2>
+    <p>Pick a gun and where you hit. It works the numbers the same way the game does, vest included.</p>
+    <div class="calc">
+      <div>
+        <label for="cgun">Gun</label>
+        <input id="cgun" list="gunlist" value="Mlock 17" autocomplete="off">
+        <datalist id="gunlist"></datalist>
+        <label>Where you hit</label>
+        <div class="seg" id="part" role="group" aria-label="Body part">
+          <button type="button" data-v="head" aria-pressed="false">Head</button>
+          <button type="button" data-v="torso" aria-pressed="true">Torso</button>
+          <button type="button" data-v="limb" aria-pressed="false">Arms or legs</button>
+        </div>
+        <label for="tissue">What the bullet tears through</label>
+        <select id="tissue">
+          <option value="0.9">Skin only (×0.9)</option>
+          <option value="1" selected>Muscle (×1.0, the usual)</option>
+          <option value="1.1">Bone (×1.1)</option>
+          <option value="1.15">Joint (×1.15)</option>
+          <option value="1.5">Organ (×1.5)</option>
+          <option value="1.6">Artery, makes them bleed (×1.6)</option>
+        </select>
+        <div class="row2">
+          <div><label for="wood">Shooting through wood</label>
+            <select id="wood"><option value="0">No</option><option value="1">1 board</option><option value="2">2 boards</option></select></div>
+          <div><label for="hp">Target health</label><input id="hp" type="number" min="50" max="200" value="100"></div>
+        </div>
+        <label for="vest"><input id="vest" type="checkbox" style="width:auto;min-height:auto;margin-right:8px;vertical-align:middle">Target wears a bulletproof vest</label>
+      </div>
+      <div class="out" aria-live="polite">
+        <h3 id="rname">Mlock 17</h3>
+        <div class="stat">
+          <div><span>Damage a hit</span><b id="rdmg">0</b></div>
+          <div><span>Hits to drop</span><b id="rshots">0</b></div>
+          <div><span>Fastest time</span><b id="rtime">0s</b></div>
+          <div><span>Mag</span><b id="rmag">0</b></div>
+        </div>
+        <div class="hpbar" id="sim"></div>
+        <p class="note" id="rnote" style="margin-top:12px"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="damage">
+  <div>
+    <h2>How damage works</h2>
+    <p>Every bullet goes through the same steps on the server. The numbers come straight from the game's code.</p>
+    <ol class="steps">
+      <li><b>Base damage</b> from the gun for the part you hit: head, torso, or arms and legs.</li>
+      <li><b>Body part boost:</b> head ×1.95, torso ×1.25, arms and legs ×1.15.</li>
+      <li><b>Cover:</b> each wood board the bullet goes through keeps 70% of the damage. Bullets punch through up to 4 panes of glass and 2 thin boards.</li>
+      <li><b>What it hits inside:</b> skin ×0.9 up to artery ×1.6. Organs and arteries hit hardest, and arteries make you bleed.</li>
+      <li><b>Vest:</b> a torso hit on someone wearing one does half (see vests below).</li>
+      <li><b>Final hit:</b> ×1.25. But 1 hit in 10 is a graze that only does a fifth of that and says "You felt something graze your…".</li>
+    </ol>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><h3>Headshots end fights</h3><p>A 9mm pistol does about <b>117</b> to the head and about <b>34</b> to the torso. One clean headshot drops most people.</p></div>
+      <div class="card"><h3>Bolt actions one shot</h3><p>Bolt action rifles and muskets have 100 base damage everywhere. Anything they hit goes down.</p></div>
+      <div class="card"><h3>Dirty guns jam</h3><p>Every shot adds grime. Dirty guns jam more, and drums and extended mags jam more than a normal mag. Clean it with a <b>Gun Cleaning Kit</b> from the Pawn Shop.</p></div>
+      <div class="card"><h3>Shots leave evidence</h3><p>Gunshots get reported to the police unless you're an officer on duty. Every shell casing on the ground keeps your gun's serial number.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="attachments">
+  <div>
+    <h2>Attachments</h2>
+    <p>Hold the attachment and pick a gun to fit it. Most are sold at the <b>Attachment Plug</b>, 4 of each per restock. Prices are base prices; the city market moves them a little.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Attachment</th><th>What it does</th><th>Price</th></tr></thead>
+        <tbody id="abody"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="where">
+  <div>
+    <h2>Where to get guns</h2>
+    <div class="grid">
+      <div class="card"><span class="tag b">Legal</span><h3>Hank's Guns and Tackle</h3><p>Needs a gun permit (7 days, renew in the last 2). You get checked first: no arrests in 72 hours and no crimes in 24. The check takes 20 minutes, and you can buy 3 guns a day. If you're denied you get half back.</p><p class="pay">$2,800 to $11,500</p></div>
+      <div class="card"><span class="tag">Revolvers</span><h3>Dreadhead</h3><p>Sells 8 revolvers, but only when 10 or more people are in the server.</p><p class="pay">$3,000 each</p></div>
+      <div class="card"><span class="tag g">Game pass</span><h3>The Connect</h3><p>4 pistols a day, the same on every server. New stock at midnight Chicago time. You can buy 2 different guns a day. Some days a semi auto rifle shows up.</p><p class="pay">Regular $4,900–7,900 · Extended $11,000–13,500 · Drum $14,000–15,000 · 100 round $17,000 · Rifle $15,000–20,000</p></div>
+      <div class="card"><span class="tag g">Game pass</span><h3>Unknown weapon supplier</h3><p>Gives you a batch of 3 pistols or revolvers to sell, then you wait a day. An attachment supplier works the same way with switches, binary triggers and beams.</p></div>
+      <div class="card"><span class="tag r">Factions</span><h3>Black market crates</h3><p>Each faction sees its own 5 pistols and 3 rifles. Leaders order a crate with faction points, and members pick it up. Up to 2 crates out at once.</p><p class="pay">800 to 3,500 points</p></div>
+      <div class="card"><span class="tag r">Illegal</span><h3>3D printer</h3><p>Buy a $15,000 printer for your apartment plus filament, nozzles, plates, tools and a parts kit per gun. Print up to 4 a day. Prints can warp, and bad ones can blow up.</p><p class="pay">Files $4,200–8,400</p></div>
+      <div class="card"><span class="tag r">Illegal</span><h3>Illegal shipment</h3><p>A crate with 1 rifle and 2 handguns, once a day. The police get told the moment you open it, so grab the guns and run.</p><p class="pay">$45,000</p></div>
+      <div class="card"><span class="tag b">Police</span><h3>Police armory</h3><p>On duty officers draw from the armory: Remington 870, Mossberg 590, Benelli M4, DTI-15, DDM4 V7, MK18 and Remington 700.</p></div>
+      <div class="card"><span class="tag">Selling</span><h3>Pawn Shop</h3><p>Big Lou at the strip stores buys guns and sells Gun Cleaning Kits.</p></div>
+    </div>
+    <h3 style="margin-top:32px">Melee, at the Back Alley Dealer</h3>
+    <div class="bars" id="melee"></div>
+  </div>
+</section>
+
+<section class="band alt" id="vests">
+  <div>
+    <h2>Vests and health</h2>
+    <div class="grid">
+      <div class="card"><h3>Bulletproof vest</h3><p>Corner stores sell them for <b>$1,500</b> (5 per store, restock every hour, carry 1).</p><p>Torso hits do <b>half damage</b>. Head, arms and legs aren't covered. The vest blocks about <b>80 damage</b> in all, then it breaks. You lose it if you die.</p></div>
+      <div class="card"><h3>Bleeding</h3><p>Hits to arteries make you bleed. Wrap up with <b>Bandages</b> ($25 at the corner store), or call 911 for a paramedic. Downed players can be revived.</p></div>
+      <div class="card"><h3>Weight matters</h3><p>Your weight runs from 120 to 260 lb. Heavier builds hit harder in fist fights and have more health, about 90% up to 125%. The gym and the treadmill help you slim down.</p></div>
+      <div class="card"><h3>Stamina</h3><p>Sprinting, jumping and vaulting fences use stamina. Sprint at a fence and jump to vault it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="jobs">
+  <div>
+    <h2>Jobs</h2>
+    <p>Open the <b>Jobs</b> app on your phone to see every job and get directions. Legal pay is capped at <b class="pay">$6,000 an hour</b>, or <b class="pay">$12,000</b> with the 2x cash pass. The 2x pass also doubles what you earn.</p>
+    <div class="grid" id="jobgrid"></div>
+    <h3 style="margin-top:32px">City Jobs Center</h3>
+    <p>Sign up at the counter and you get a uniform and the tools.</p>
+    <div class="bars" id="civ"></div>
+  </div>
+</section>
+
+<section class="band alt" id="hustles">
+  <div>
+    <h2>Hustles and other money</h2>
+    <div class="grid">
+      <div class="card"><span class="tag r">Crime</span><h3>Rob a corner store</h3><p>Pull a gun on the clerk, bag the register for 40 seconds and get out. The alarm goes off after 150 seconds. Then the store is shut for 15 minutes.</p><p class="pay">$350–650</p></div>
+      <div class="card"><span class="tag r">Crime</span><h3>Break-ins</h3><p>A crowbar (5 uses) takes 20 seconds on a door or safe and works 75% of the time. A lockpick (3 uses) takes 30 seconds and works half the time. Fail and that door locks you out for a while.</p><p class="pay">Crowbar or lockpick $1,000</p></div>
+      <div class="card"><span class="tag r">Crime</span><h3>Card skimming</h3><p>Put a skimmer ($2,100) on an ATM, then write cards with your laptop. Each card is good for 20 minutes. There's a 1 in 5 chance a camera catches you.</p><p class="pay">Up to $2,500 a card</p></div>
+      <div class="card"><span class="tag r">Crime</span><h3>Grow Leaf</h3><p>Get pots, seeds and water from The Grower. You can run 2 pots. A plant takes 12 minutes to grow and needs water every 200 seconds, or it dies. Each plant gives 3 to 5, and the price changes every 5 minutes.</p><p class="pay">$105–130 each</p></div>
+      <div class="card"><span class="tag">Work</span><h3>Popcorn</h3><p>Buy kernels, butter, caramel and bags from the Popcorn Supplier, make popcorn and sell it.</p></div>
+      <div class="card"><span class="tag">Bank</span><h3>Chicago First Credit Union</h3><p>Keep your cash safe. You can take out $5,000 a day with a $3 fee. A card pays at food, clothes, car and housing shops.</p></div>
+      <div class="card"><span class="tag">Loans</span><h3>Loan shark</h3><p>After 2 hours of play you can borrow $1,000, $2,500 or $5,000 at 20%. You have 20 minutes to pay it back, or he puts a bounty on you.</p></div>
+      <div class="card"><span class="tag">Events</span><h3>Hosted events</h3><p>House parties and cookouts pay guests $10 a second while they run (3 or more people, no AFK).</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="todo">
+  <div>
+    <h2>Things to do</h2>
+    <div class="grid">
+      <div class="card"><h3>Start or join a faction</h3><p>Starting one costs $1,500 and staff approve the name. Up to 30 members. Hold territory to earn points, order gun crates, and go to war with other factions.</p></div>
+      <div class="card"><h3>Fight club</h3><p>Step on the mat to fight while the crowd bets. Fighters get a cut, and winners get more. You can't Bang Check inside.</p></div>
+      <div class="card"><h3>Learn fight styles</h3><p>Hit the gym bags. Every 200 punches unlocks one of 17 styles, like Haymaker, Philly or Muay Thai. Pick it under Fight styles.</p></div>
+      <div class="card"><h3>Buy a car</h3><p>Southside Motors sells 7 cars in 12 colours. Passengers can hang out the window to shoot: X, L3 or the HANG OUT button on mobile.</p></div>
+      <div class="card"><h3>Get an apartment</h3><p>Furnish it, keep a safe, put a 3D printer on the print table, and throw house parties.</p></div>
+      <div class="card"><h3>Look fresh</h3><p>Clothing store and barber shop for your fit, hair and beard. Masks, gloves and spray paint at the corner store.</p></div>
+      <div class="card"><h3>Bang Check</h3><p>Walk up with a gun out and ask someone where they're from. Denying it costs their faction points.</p></div>
+      <div class="card"><h3>Emotes and sprays</h3><p>Open Emotes for dances and walks. Tag walls with spray paint.</p></div>
+    </div>
+    <h3 style="margin-top:32px">Southside Motors</h3>
+    <div class="bars" id="cars"></div>
+  </div>
+</section>
+
+<section class="band alt" id="passes">
+  <div>
+    <h2>Game passes</h2>
+    <div class="grid">
+      <div class="card"><h3>2x Cash</h3><p>Doubles what you earn and raises the legal pay cap to $12,000 an hour.</p></div>
+      <div class="card"><h3>Gun permit</h3><p>Lets you buy at Hank's Guns and Tackle for 7 days at a time.</p></div>
+      <div class="card"><h3>Weapon Connect</h3><p>Buy from The Connect's daily pistol table.</p></div>
+      <div class="card"><h3>Supplier access</h3><p>Weapon supplier and illegal attachment supplier batches.</p></div>
+      <div class="card"><h3>Half jail time</h3><p>Cuts your jail sentence in half.</p></div>
+      <div class="card"><h3>More</h3><p>Extra character slot, bigger safe (40 slots), Fight Club backer (bet up to $20,000), crowbar, lockpick, faction 2x boost and spray paint packs.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="band" id="heists">
+  <div>
+    <h2>Heists</h2>
+    <p>Heists are crew jobs for factions. Talk to <b>Ramón</b> at Ramón's Envíos: he tells you a story or two, then "Talk business" opens the heist list. You need a crew of at least 3 from your faction, and at least 2 police online. When the job is done, bring the bags back to Ramón to get paid.</p>
+    <div class="grid">
+      <div class="card"><h3>Corner store safe</h3><p>Hold up the clerk, watch the door and crack the back-office safe with the dial.</p><p><span class="tag">Lookout, one on the clerk, one on the dial</span></p><p class="pay">$1,600 to $2,300 · 25 faction points</p></div>
+      <div class="card"><h3>ATM sweep</h3><p>Three ATMs across the city run the same old software. Split up and hack all three before the bank locks them.</p><p><span class="tag">One hacker per ATM</span></p><p class="pay">Paid per ATM · 30 faction points</p></div>
+      <div class="card"><h3>Motel stash</h3><p>A rival crew stashes product money in one of the motel rooms upstairs. Nobody knows which room.</p><p><span class="tag">Two search, one watches the lot</span></p><p class="pay">$1,900 to $2,700 · maybe a gun · 35 points</p></div>
+      <div class="card"><h3>Pawn shop backroom</h3><p>Drill through the office door or the back door (about 25 seconds, and the alarm goes off), crack the office safe for the case key, unlock the cage, smash the glass and grab all four items.</p><p><span class="tag r">Alarm</span><span class="tag">One drills, one cracks, the rest watch the street</span></p><p class="pay">$400 to $600 an item · always a pistol · 30 points</p></div>
+    </div>
+    <h3 style="margin-top:32px">How a heist goes</h3>
+    <ol class="steps">
+      <li><b>Plan it with Ramón.</b> Pick a job. Your crew gets a card at the top of the screen with the goal and a timer.</li>
+      <li><b>Get there in time.</b> You have about 6 to 7 minutes to reach the spot.</li>
+      <li><b>Do the job.</b> Prompts only show for your crew. Police get a dispatch when an alarm goes off.</li>
+      <li><b>Escape.</b> Bags stay good for 5 minutes and you have 8 minutes to bring them to Ramón.</li>
+      <li><b>Cash out.</b> Ramón keeps a 15% cut. Crime money is capped at $6,000 an hour (more with 2x Cash).</li>
+    </ol>
+    <div class="grid" style="margin-top:24px">
+      <div class="card"><h3>Cooldowns</h3><p>After a heist you wait 10 minutes for the next one, and your faction waits 20.</p></div>
+      <div class="card"><h3>Cops catching you</h3><p>Police who recover a bag get paid for it, and the crew loses that money.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="court">
+  <div>
+    <h2>Court and jail</h2>
+    <p>When you get booked, you can go to the <b>District Court</b> in front of <b>Judge Whitaker</b>. The judge reads your charges and asks you questions. Answer within 15 seconds or the judge takes it as a guilty plea.</p>
+    <div class="grid">
+      <div class="card"><h3>Guilty</h3><p>About 6 in 10 cases end in a conviction. You serve the rest of your sentence and pay $150 in court costs.</p></div>
+      <div class="card"><h3>Not guilty</h3><p>You are released on the spot and the charges are dropped from your record.</p></div>
+      <div class="card"><h3>One at a time</h3><p>Only one case is heard at a time, and you need at least 30 seconds left on your sentence to go to court.</p></div>
+      <div class="card"><h3>Half jail time</h3><p>The game pass cuts every sentence in half.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div><p>Numbers are taken from the game as of December 19, 2026. Store prices are base prices; the city market and tax move them a little.</p></div>
+</footer>
+</main>
+</div>
+
+<script>
+{
+const G=[["7.62 AR Pistol Mini",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2600"],["A.C. 11-87",29,13,8,4,0.3,0,90,"12 Gauge","Shotgun","F2400"],["A.C. Tek-9",48,22,14,32,0.13,0,170,"9mm","Pistol","F1400"],["AP-5",48,22,14,30,0.13,0,170,"9mm","Rifle","F2700"],["AP-5 Custom",48,22,14,50,0.13,0,170,"9mm","Rifle","F2900"],["AR-9 Carbine",48,22,14,32,0.13,0,170,"9mm","Rifle","F2900"],["Arsenal BA-5",100,100,100,5,1.1,0,320,".308 Winchester","Bolt","F2800"],["Awsten Mark 1",48,22,14,28,0.075,0,140,"9mm","SMG","F2900"],["B&D MP9",48,22,14,30,0.075,0,140,"9mm","SMG","F3200"],["BFT-47",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2300"],["BFT-47 Custom",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2400"],["BFT-47 Pistol Drum",90,41,27,75,0.145,0,190,"7.62x39mm","Rifle","F2500"],["Baikol MP-133",29,13,8,4,0.8,0,90,"12 Gauge","Shotgun","F2800"],["Baikol MP-153",29,13,8,4,0.3,0,90,"12 Gauge","Shotgun","F2900"],["Baikol MP-155",29,13,8,4,0.3,0,90,"12 Gauge","Shotgun","F2900"],["Baretta 92FS",48,22,14,15,0.145,0,150,"9mm","Pistol","F900 H5400"],["Baretta CX4 Storm",48,22,14,15,0.13,0,170,"9mm","Rifle","F2900"],["Baretta Nano",48,22,14,6,0.145,0,150,"9mm","Pistol","F1000"],["Barretta 1301",29,13,8,7,0.3,0,90,"12 Gauge","Shotgun","F2700"],["Barretta 92FS",48,22,14,15,0.145,0,150,"9mm","Pistol","F1200"],["Barretta ARX-160",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3200"],["Barretta M9",48,22,14,15,0.145,0,150,"9mm","Pistol","F1300"],["Barretta M9A3",48,22,14,17,0.145,0,150,"9mm","Pistol","F1400"],["Barretta PX4 Storm",48,22,14,17,0.145,0,150,"9mm","Pistol","F1400"],["Benneli M4",29,13,8,5,0.3,0,90,"12 Gauge","Shotgun","F2500"],["Bennelli M4",29,13,8,7,0.3,0,90,"12 Gauge","Shotgun","F2700 C"],["Block 17",48,22,14,17,0.145,0,150,"9mm","Pistol","F1500"],["Block 17 3d Printed",48,22,14,17,0.145,0,150,"9mm","Pistol","P5400"],["Block 17 Gen 3",48,22,14,17,0.145,0,150,"9mm","Pistol","F1400"],["Block 17 Generation 2",48,22,14,17,0.145,0,150,"9mm","Pistol","F1100"],["Block 17 Generation 3",48,22,14,17,0.145,0,150,"9mm","Pistol","F1100"],["Block 17 Generation 4",48,22,14,17,0.145,0,150,"9mm","Pistol","F1100"],["Block 17 Generation 5",48,22,14,17,0.145,0,150,"9mm","Pistol","F1100"],["Block 18C",48,22,14,17,0.075,0,140,"9mm","Pistol","F1300"],["Block 19",48,22,14,15,0.145,0,150,"9mm","Pistol","F1500"],["Block 19 3d Printed",48,22,14,17,0.145,0,150,"9mm","Pistol","P5400"],["Block 19 Gen 3",48,22,14,15,0.145,0,150,"9mm","Pistol","F1400"],["Block 19 Generation 3",48,22,14,15,0.145,0,150,"9mm","Pistol","F1200"],["Block 19 Generation 5",48,22,14,15,0.145,0,150,"9mm","Pistol","F1200"],["Block 19X Coyote",48,22,14,17,0.145,0,150,"9mm","Pistol","F1100"],["Block 19x",48,22,14,19,0.145,0,150,"9mm","Pistol","F1400"],["Block 20",64,29,19,15,0.145,0,150,"10mm","Pistol","F1500"],["Block 20 3d Printed",64,29,19,15,0.145,0,150,"10mm","Pistol","P8400"],["Block 20 Generation 4",64,29,19,10,0.145,0,160,"10mm","Pistol","F1400"],["Block 21",62,28,18,13,0.145,0,150,".45 ACP","Pistol","F1500"],["Block 21 3d Printed",62,28,18,13,0.145,0,150,".45 ACP","Pistol","P8400"],["Block 22",59,27,18,15,0.145,0,150,".40 S&W","Pistol","F1500"],["Block 22 3d Printed",59,27,18,15,0.145,0,150,".40 S&W","Pistol","P6600"],["Block 23",59,27,18,13,0.145,0,150,".40 S&W","Pistol","F1500"],["Block 23 3d Printed",59,27,18,13,0.145,0,150,".40 S&W","Pistol","P6600"],["Block 23 Generation 5",59,27,18,13,0.145,0,160,".40 S&W","Pistol","F1000"],["Block 23 Generation 5 MOS",59,27,18,13,0.145,0,160,".40 S&W","Pistol","F900"],["Block 26",48,22,14,10,0.145,0,150,"9mm","Pistol","F1500"],["Block 26 3d Printed",48,22,14,10,0.145,0,150,"9mm","Pistol","P4200"],["Block 26 Gen 4",48,22,14,10,0.145,0,150,"9mm","Pistol","F1300"],["Block 27 Generation 4",59,27,18,9,0.145,0,140,".40 S&W","Pistol","F1100"],["Block 28",40,18,12,10,0.145,0,150,".380 ACP","Pistol","F1500"],["Block 29",64,29,19,10,0.145,0,150,"10mm","Pistol","F1500"],["Block 29 3d Printed",64,29,19,10,0.145,0,150,"10mm","Pistol","P7200"],["Block 40",64,29,19,15,0.145,0,150,"10mm","Pistol","F1600"],["Block 40 Generation 4",64,29,19,10,0.145,0,170,"10mm","Pistol","F1300"],["Block 41",62,28,18,13,0.145,0,150,".45 ACP","Pistol","F1600"],["Block 42",40,18,12,6,0.145,0,150,".380 ACP","Pistol","F1600"],["Block 43 Pink",48,22,14,6,0.145,0,150,"9mm","Pistol","F1300"],["Block 45",48,22,14,17,0.145,0,150,"9mm","Pistol","F1600"],["Block 45 3d Printed",48,22,14,17,0.145,0,150,"9mm","Pistol","P7800"],["Brauning Hi-Power",48,22,14,13,0.145,0,150,"9mm","Pistol","F1200"],["Brauning Walking Fire 18",100,60,39,20,0.09,0,190,".30-06","Rifle","F2300"],["Brown Bess Musket",100,100,100,1,2.5,0,200,"Lead Ball","Bolt","F3200"],["CGR AK",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3500"],["CZ Skorpeon",48,22,14,20,0.13,0,170,"9mm","Rifle","F3100"],["CZ Skorpeon Custom",48,22,14,20,0.13,0,170,"9mm","Rifle","F2700"],["CZ Skorpeon EVO 3",48,22,14,30,0.13,0,170,"9mm","Rifle","F3100"],["CZ Skorpeon vz. 61",33,15,10,20,0.075,0,140,".32 ACP","Pistol","F1000"],["Centurion Arms Draco",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2700"],["Centurion Arms Draco 9S",48,22,14,35,0.13,0,170,"9mm","Rifle","F2500"],["Centurion Arms Micro Draco AK",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3300"],["Centurion Arms Mini Draco AK",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3300"],["Centurion Arms WASR-10",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3300"],["Centurion Arms WASR-M",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3500"],["Centurion C39",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2500"],["Centurion C39 Micro",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2400"],["Centurion C39 Micro Custom",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3300"],["Chiapa Rhino 20DS",75,34,22,6,0.3,0,160,".357 Magnum","Revolver","F1600"],["DSA SA-58",100,55,36,20,0.22,0,260,"7.62x51mm NATO","Rifle","F2600"],["Daniels Defense DDM4 300S",81,37,24,30,0.145,0,190,".300 Blackout","Rifle","F2500"],["Daniels Defense DDM4 V7",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F3200 C"],["Daniels Defense MK18",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F3000 C"],["De Lyle Hush Carbine",62,28,18,7,0.13,0,170,".45 ACP","Bolt","F2200"],["Defender .45",62,28,18,7,0.145,0,150,".45 ACP","Pistol","F1100"],["Del-Tan DTI-15",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F2300 C"],["Desert Beagle .50",92,42,27,7,0.24,0,170,".50 AE","Pistol","F1400"],["Dezert Eagle",92,42,27,7,0.24,0,170,".50 AE","Pistol","F1700"],["Dezert Eagle Combat",92,42,27,7,0.24,0,170,".50 AE","Pistol","F1200"],["Dezert Eagle Mark XIX",92,42,27,7,0.24,0,170,".50 AE","Pistol","F1800"],["Dezert Eagle TTS",92,42,27,7,0.24,0,170,".50 AE","Pistol","F2700"],["DoubleTap Derringer",48,22,14,2,0.145,0,150,"9mm","Pistol","F1500"],["Drako",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2900"],["Drako BFD",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3100"],["Drako Combat",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3200"],["Drako Custom",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2700"],["Drako Drum",90,41,27,75,0.145,0,190,"7.62x39mm","Rifle","F2200"],["Dueller's Flintlock",100,75,49,1,2.5,0,200,"Lead Ball","Bolt","F900"],["Enfeld L85A2",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3100"],["Ermo Maschin 40",48,22,14,32,0.075,0,140,"9mm","SMG","F3400"],["Ermo Maschin 40 Twin",48,22,14,32,0.075,0,140,"9mm","SMG","F2900"],["Extar EXP-556",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F2700"],["FM 502",29,13,8,15,0.12,0,170,".22 LR","Pistol","F1100"],["FM Five-Seven",48,22,14,20,0.145,0,150,"5.7x28mm","Pistol","F1500"],["FM Five-Seven Carbine Kit",48,22,14,20,0.13,0,170,"5.7x28mm","Rifle","F2600"],["FM Five-Seven Drum",48,22,14,50,0.145,0,150,"5.7x28mm","Pistol","F1100"],["FM Five-Seven II",48,22,14,20,0.145,0,150,"5.7x28mm","Pistol","F1600"],["FM Herstol F2000",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3300"],["FM Herstol FNC",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3000"],["FM Herstol FNP-45",62,28,18,14,0.16,0,150,".45 ACP","Pistol","F1500"],["FM Herstol FNX-45",62,28,18,15,0.145,0,150,".45 ACP","Pistol","F800"],["FM Herstol Five-seveN",48,22,14,20,0.145,0,150,"5.7x28mm","Pistol","F1500"],["FM Herstol Five-seveN MK3",48,22,14,20,0.12,0,175,"5.7x28mm","Pistol","F1600"],["FM Herstol M249",75,34,22,100,0.075,0,200,"5.56x45mm","SMG","F3100"],["FM Herstol SCAR-L",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3400"],["FM PS90",48,22,14,50,0.13,0,170,"5.7x28mm","Rifle","F3200"],["FM SCAR 15P",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F3100"],["FM SCAR 15P Custom",75,34,22,50,0.145,0,190,"5.56x45mm","Rifle","F2500"],["FM SCAR-H",100,55,36,20,0.22,0,260,"7.62x51mm NATO","Rifle","F2400"],["FMX-45",62,28,18,15,0.145,0,150,".45 ACP","Pistol","F900"],["Fahmas F1",75,34,22,25,0.095,0,195,"5.56x45mm","Rifle","F3000"],["GSC GA-416",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F2300"],["Galeel AR",75,34,22,35,0.095,0,195,"5.56x45mm","Rifle","F3200"],["Galeel Ace Pistol",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F3300"],["Galeel Ace Pistol Custom",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F2400"],["Gerat Last Ditch 3008",48,22,14,32,0.075,0,140,"9mm","SMG","F2900"],["Guidelamp Greaser",62,28,18,30,0.075,0,140,".45 ACP","SMG","F2400"],["Gustlof People's Rifle",84,38,25,30,0.145,0,190,"7.92x33mm Kurz","Rifle","F3100"],["Hanel Maschin 41",48,22,14,32,0.075,0,140,"9mm","SMG","F2800"],["Hanel Sturm 42",84,38,25,30,0.09,0,190,"7.92x33mm Kurz","Rifle","F3000"],["Hanel Sturm 44",84,38,25,30,0.09,0,190,"7.92x33mm Kurz","Rifle","F3000"],["Hekler & Koch G36",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3200"],["Hekler & Koch G36K",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3200"],["Hekler & Koch HK416",75,34,22,30,0.09,0,190,"5.56x45mm","Rifle","F2900"],["Hekler & Koch HK416 A5",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3400"],["Hekler & Koch HK416D",75,34,22,30,0.09,0,190,"5.56x45mm","Rifle","F3300"],["Hekler & Koch MK-23 SOCOM",62,28,18,12,0.16,0,150,".45 ACP","Pistol","F1600"],["Hekler & Koch MP7A2",46,21,14,30,0.075,0,140,"4.6x30mm","SMG","F2800"],["Hekler & Koch USP .45",62,28,18,12,0.16,0,150,".45 ACP","Pistol","F1500"],["Hekler & Koch VP40",59,27,18,13,0.145,0,150,".40 S&W","Pistol","F900"],["Hellpup",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3100"],["Hellpup Drum",90,41,27,75,0.145,0,190,"7.62x39mm","Rifle","F3400"],["HiBlock G1",48,22,14,8,0.145,0,150,"9mm","Pistol","F1400"],["HiBlock Model JCP",59,27,18,10,0.145,0,140,".40 S&W","Pistol","F900"],["Hy-Point C9",48,22,14,8,0.145,0,150,"9mm","Pistol","F1700 H2800"],["Hy-Point JXP10",64,29,19,10,0.145,0,150,"10mm","Pistol","F1100"],["Ingrem MAC-10",62,28,18,30,0.075,1,140,".45 ACP","SMG","F1400"],["Inter Ordnanse NAK-9",48,22,14,33,0.13,0,170,"9mm","Rifle","F2500"],["Intratek TEC-9",48,22,14,32,0.13,0,170,"9mm","Pistol","F900"],["Kalash KR-103",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3000"],["Kalash KR-103 II",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2700"],["Kalash KR-103 TTS",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3000"],["Kalashnikof AK-103",90,41,27,30,0.1,0,190,"7.62x39mm","Rifle","F3400"],["Kalashnikof AK-12",73,33,21,30,0.088,0,195,"5.45x39mm","Rifle","F3300"],["Kalashnikof AK-47",90,41,27,30,0.1,0,190,"7.62x39mm","Rifle","F3400"],["Kalashnikof AK-74",73,33,21,30,0.088,0,195,"5.45x39mm","Rifle","F3100"],["Kalashnikof AKM",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2800"],["Kalashnikof AKM Type 3",90,41,27,30,0.1,0,190,"7.62x39mm","Rifle","F3300"],["Kalashnikof AKS-74U",73,33,21,30,0.09,0,190,"5.45x39mm","Rifle","F2500"],["Kalashnikof KR-103",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3300"],["Kanik TP9",48,22,14,18,0.145,0,150,"9mm","Pistol","F1700"],["Kel-Tek KSG",29,13,8,14,0.8,0,90,"12 Gauge","Shotgun","F3400"],["Kel-Tek PLR-16",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F3200"],["Kel-Teq PLR-16",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F2500"],["Kel-Teq PLR-16 Custom",75,34,22,50,0.145,0,190,"5.56x45mm","Rifle","F3000"],["Kel-Teq PLR-16 Drum",75,34,22,75,0.145,0,190,"5.56x45mm","Rifle","F2300"],["Kel-Teq PLR-22",33,15,10,26,0.12,0,170,".22 WMR","Rifle","F2500"],["Kel-Teq PMR-30",33,15,10,30,0.12,0,170,".22 WMR","Pistol","F1500"],["Kel-Teq SUB-2000",48,22,14,33,0.13,0,170,"9mm","Rifle","F3300"],["Kel-Teq SUB-2000 Custom",48,22,14,50,0.13,0,170,"9mm","Rifle","F2400"],["Kolibri 2.7mm",13,6,4,6,0.12,0,90,"2.7x9mm Kolibri","Pistol","F800"],["Kolt Government 1911",62,28,18,7,0.145,0,150,".45 ACP","Pistol","F900"],["Kolt M16A1",75,34,22,20,0.095,0,195,"5.56x45mm","Rifle","F2900"],["Kolt M16A2",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3000"],["Kolt M16A4",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3200"],["Kolt M1911",62,28,18,7,0.145,0,150,".45 ACP","Pistol","F1400 H5200"],["Kolt M1911A1",62,28,18,7,0.16,0,150,".45 ACP","Pistol","F1400"],["Kolt M4 Carbine",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F2500"],["Kolt M4A1",75,34,22,30,0.09,0,190,"5.56x45mm","Rifle","F2400"],["Kolt Service .45",62,28,18,7,0.145,0,150,".45 ACP","Pistol","F1200"],["Komission Rifle 88",100,100,100,5,1.1,0,320,"7.92x57mm Mauser","Bolt","F3300"],["Korovin Pocket",26,12,8,8,0.145,0,150,".25 ACP","Pistol","F900"],["Korovin Tula 41",53,24,16,35,0.075,0,140,"7.62x25mm Tokarev","SMG","F2600"],["Kris Vektor",62,28,18,25,0.075,0,140,".45 ACP","SMG","F3300"],["Kris Vektor SDP",62,28,18,25,0.13,0,170,".45 ACP","Rifle","F2800"],["Kryss Vektor Custom",62,28,18,100,0.13,0,170,".45 ACP","Rifle","F2700"],["Kryss Vektor FF",62,28,18,33,0.13,0,170,".45 ACP","Rifle","F2600"],["Kryss Vektor SDP",62,28,18,33,0.13,0,170,".45 ACP","Rifle","F2200"],["Kryss Vektor SDP .22",29,13,8,10,0.12,0,170,".22 LR","Rifle","F2300"],["Kryss Vektor SDP Custom",62,28,18,50,0.13,0,170,".45 ACP","Rifle","F3000"],["Kymber K6S",75,34,22,6,0.3,0,160,".357 Magnum","Revolver","F1100 D3000"],["Kymber Micro 9",48,22,14,7,0.145,0,150,"9mm","Pistol","F1300"],["Lee-Enfeld Number 4 Marksman",100,100,100,10,1.3,0,400,".303 British","Bolt","F2400"],["Lee-Enfeld Smelly Mark 3",100,100,100,10,1.1,0,320,".303 British","Bolt","F2700"],["Lifekard .22",29,13,8,1,0.12,0,170,".22 LR","Pistol","F1600"],["Lugar Parabel 08",48,22,14,8,0.145,0,150,"9mm","Pistol","F800"],["Lugar Parabellum 08",48,22,14,8,0.145,0,150,"9mm","Pistol","F1200"],["Luty Garage SMG",48,22,14,30,0.13,0,170,"9mm","Rifle","F2900"],["M1 Garrand",100,60,39,8,0.22,0,260,".30-06","Rifle","F2800"],["MAK-10",62,28,18,30,0.075,0,140,".45 ACP","Pistol","F1700"],["MDP-9",48,22,14,30,0.13,0,170,"9mm","Rifle","F2800"],["MDP-9 Custom",48,22,14,33,0.13,0,170,"9mm","Rifle","F2700"],["MK18 .300 Blackout",81,37,24,30,0.145,0,190,".300 Blackout","Rifle","F3000"],["Makarof PM",44,20,13,8,0.14,0,140,"9x18mm Makarov","Pistol","F1000"],["Maksim 9 Integral",48,22,14,17,0.145,0,150,"9mm","Pistol","F1600"],["Manlicher Long 93",100,100,100,5,1.1,0,320,"6.5x53mmR","Bolt","F2800"],["Masterpeace DMG",48,22,14,33,0.13,0,170,"9mm","Rifle","F3400"],["Masterpeace DMG Custom",48,22,14,50,0.13,0,170,"9mm","Rifle","F2200"],["Masterpeace Defender",48,22,14,30,0.13,0,170,"9mm","Pistol","F1000"],["Masterpeace MPA Grim Reaper",48,22,14,30,0.13,0,170,"9mm","Pistol","F800"],["Mauzer Broomstick 96",51,23,15,10,0.145,0,150,"7.63x25mm Mauser","Pistol","F1500"],["Mauzer C96 Red Nine",51,23,15,10,0.15,0,165,"7.63x25mm Mauser","Pistol","F1300"],["Mauzer Jager 40",100,100,100,5,1.1,0,320,"7.92x57mm Mauser","Bolt","F3100"],["Mauzer Karbiner 98",100,100,100,5,1.1,0,320,"7.92x57mm Mauser","Bolt","F2900"],["Mauzer Karbiner 98 Marksman",100,100,100,5,1.3,0,400,"7.92x57mm Mauser","Bolt","F3400"],["Micro AR Pistol",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F3200"],["Micro Drako",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3400"],["Micro Drako Combat",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3400"],["Micro Drako Custom",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2800"],["Micro Drako Drum",90,41,27,75,0.145,0,190,"7.62x39mm","Rifle","F2400"],["Micro Drako FF",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3100"],["Micro Drako Gold",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2700"],["Micro Drako Mk2",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2500"],["Micro Drako Platinum",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2800"],["Micro Drako SBR",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3200"],["Mini Drako",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2300"],["Mini Drako Combat",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2300"],["Mini Drako Custom",90,41,27,75,0.145,0,190,"7.62x39mm","Rifle","F3000"],["Mini Drako Drum",90,41,27,75,0.145,0,190,"7.62x39mm","Rifle","F3400"],["Mini Drako Mk2",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2300"],["Mini Oozi",48,22,14,32,0.075,1,140,"9mm","SMG","F1400"],["Mlock 17",48,22,14,17,0.145,0,150,"9mm","Pistol","F900"],["Mlock 17 100rd",48,22,14,100,0.145,0,150,"9mm","Pistol","F1300"],["Mlock 17 BSK",48,22,14,50,0.145,0,150,"9mm","Pistol","F800"],["Mlock 17 Binary Trigger",48,22,14,33,0.145,0,150,"9mm","Pistol","F800"],["Mlock 17 Carbine Kit",48,22,14,17,0.145,0,150,"9mm","Pistol","F1400"],["Mlock 17 Custom",48,22,14,33,0.145,0,150,"9mm","Pistol","F1100"],["Mlock 17 Gold",48,22,14,17,0.145,0,150,"9mm","Pistol","F800"],["Mlock 17 Optic",48,22,14,17,0.145,0,150,"9mm","Pistol","F1300"],["Mlock 17 Poly80",48,22,14,33,0.145,0,150,"9mm","Pistol","F1300"],["Mlock 17 Poly80 II",48,22,14,50,0.145,0,150,"9mm","Pistol","F1200"],["Mlock 18",48,22,14,33,0.145,0,150,"9mm","Pistol","F900"],["Mlock 19",48,22,14,15,0.145,0,150,"9mm","Pistol","F900"],["Mlock 19 II",48,22,14,100,0.145,0,150,"9mm","Pistol","F1000"],["Mlock 19X",48,22,14,17,0.145,0,150,"9mm","Pistol","F900"],["Mlock 19X Alt Custom",48,22,14,50,0.145,0,150,"9mm","Pistol","F1400"],["Mlock 19X Carbine Kit Custom",48,22,14,33,0.145,0,150,"9mm","Rifle","F2800"],["Mlock 19X Custom",48,22,14,33,0.145,0,150,"9mm","Pistol","F1000"],["Mlock 19X Extended",48,22,14,33,0.145,0,150,"9mm","Pistol","F1600"],["Mlock 19X Poly80",48,22,14,50,0.145,0,150,"9mm","Pistol","F1200"],["Mlock 19X TTS",48,22,14,33,0.145,0,150,"9mm","Pistol","F1400"],["Mlock 20",64,29,19,15,0.145,0,150,"10mm","Pistol","F900"],["Mlock 20 BFD",64,29,19,50,0.145,0,150,"10mm","Pistol","F900"],["Mlock 20 Drum",64,29,19,50,0.145,0,150,"10mm","Pistol","F1300"],["Mlock 20 Extended",64,29,19,33,0.145,0,150,"10mm","Pistol","F1500"],["Mlock 20 II",64,29,19,15,0.145,0,150,"10mm","Pistol","F1300"],["Mlock 20 Optic",64,29,19,15,0.145,0,150,"10mm","Pistol","F1700"],["Mlock 20 Platinum",64,29,19,33,0.145,0,150,"10mm","Pistol","F1100"],["Mlock 20 Poly80",64,29,19,15,0.145,0,150,"10mm","Pistol","F1100"],["Mlock 21",62,28,18,13,0.145,0,150,".45 ACP","Pistol","F900"],["Mlock 21 .460",73,33,21,13,0.145,0,150,".460 Rowland","Pistol","F1200"],["Mlock 21 Flush",62,28,18,50,0.145,0,150,".45 ACP","Pistol","F1200"],["Mlock 21 II",62,28,18,33,0.145,0,150,".45 ACP","Pistol","F1100"],["Mlock 21 Poly80",62,28,18,33,0.145,0,150,".45 ACP","Pistol","F1600"],["Mlock 22",59,27,18,15,0.145,0,150,".40 S&W","Pistol","F900"],["Mlock 22 Drum",59,27,18,50,0.145,0,150,".40 S&W","Pistol","F1500"],["Mlock 22 Flush",59,27,18,50,0.145,0,150,".40 S&W","Pistol","F1200"],["Mlock 22 II",59,27,18,33,0.145,0,150,".40 S&W","Pistol","F900"],["Mlock 22 Poly80",59,27,18,50,0.145,0,150,".40 S&W","Pistol","F1300"],["Mlock 23 TTS",59,27,18,33,0.145,0,150,".40 S&W","Pistol","F1100"],["Mlock 26",48,22,14,10,0.145,0,150,"9mm","Pistol","F900"],["Mlock 26 Extended",48,22,14,33,0.145,0,150,"9mm","Pistol","F1700"],["Mlock 26 Poly80",48,22,14,33,0.145,0,150,"9mm","Pistol","F1500"],["Mlock 29",64,29,19,10,0.145,0,150,"10mm","Pistol","F900"],["Mlock 29 Drum",64,29,19,50,0.145,0,150,"10mm","Pistol","F1900"],["Mlock 32",55,25,16,13,0.145,0,150,".357 SIG","Pistol","F900"],["Mlock 32 II",55,25,16,33,0.145,0,150,".357 SIG","Pistol","F1400"],["Mlock 40",64,29,19,15,0.145,0,150,"10mm","Pistol","F900"],["Mlock 40 Extended",64,29,19,33,0.145,0,150,"10mm","Pistol","F1200"],["Mlock 40 II",64,29,19,33,0.145,0,150,"10mm","Pistol","F1400"],["Mlock 40 Optic",64,29,19,15,0.145,0,150,"10mm","Pistol","F900"],["Mlock 41",62,28,18,33,0.145,0,150,".45 ACP","Pistol","F900"],["Mlock 43",48,22,14,33,0.145,0,150,"9mm","Pistol","F900"],["Mlock 43 Drum",48,22,14,50,0.145,0,150,"9mm","Pistol","F1600"],["Mlock 44",29,13,8,10,0.12,0,170,".22 LR","Pistol","F900"],["Mlock 44 II",29,13,8,33,0.12,0,170,".22 LR","Pistol","F1500"],["Mlock 45",48,22,14,17,0.145,0,150,"9mm","Pistol","F900"],["Mlock 45 Flush",48,22,14,33,0.145,0,150,"9mm","Pistol","F1400"],["Mlock 45 Poly80",48,22,14,33,0.145,0,150,"9mm","Pistol","F1500"],["Mosin-Nagent",100,100,100,5,1.3,0,400,"7.62x54mmR","Bolt","F2300"],["Mosin-Nagent Three-Line",100,100,100,5,1.1,0,320,"7.62x54mmR","Bolt","F2200"],["Mosin-Nagent Three-Line Camo",100,100,100,5,1.1,0,320,"7.62x54mmR","Bolt","F3000"],["Mosin-Nagent Three-Line Snow",100,100,100,5,1.1,0,320,"7.62x54mmR","Bolt","F3200"],["Mosin-Nagent Three-Line Wrapped",100,100,100,5,1.1,0,320,"7.62x54mmR","Bolt","F2900"],["Mossburg 500",29,13,8,5,0.8,0,90,"12 Gauge","Shotgun","F2800 H6800"],["Mossburg 500 Slug",29,13,8,5,0.8,0,90,"12 Gauge","Shotgun","F2700"],["Mossburg 590",29,13,8,8,0.8,0,90,"12 Gauge","Shotgun","F3200 C"],["Mossburg 590 Shockwave",29,13,8,6,0.8,0,90,"12 Gauge","Shotgun","F2500"],["Mossburg Shockwave",29,13,8,5,0.8,0,90,"12 Gauge","Shotgun","F2500"],["Mossburg Shockwave Custom",29,13,8,5,0.8,0,90,"12 Gauge","Shotgun","F3000"],["Nagent Seven-Shot",44,20,13,7,0.3,0,160,"7.62x38mmR Nagant","Revolver","F1300 D3000"],["Nik's EDC",48,22,14,100,0.145,0,150,"9mm","Pistol","F1600"],["Nikonof AN-94",73,33,21,30,0.088,0,195,"5.45x39mm","Rifle","F3300"],["Nonrinco SKS",90,41,27,10,0.22,0,260,"7.62x39mm","Rifle","F2300 H9800"],["Norinko SKS Custom",90,41,27,10,0.22,0,260,"7.62x39mm","Rifle","F3000"],["Omega Gideon .45",62,28,18,10,0.145,0,150,".45 ACP","Pistol","F1200"],["Oozi",48,22,14,32,0.13,0,170,"9mm","Rifle","F3100"],["Oozi Carbine",48,22,14,32,0.13,0,170,"9mm","Rifle","F3000"],["Ottomane Mauzer 03",100,100,100,5,1.1,0,320,"7.65x53mm Mauser","Bolt","F2500"],["Owin Mark 1",48,22,14,33,0.075,0,140,"9mm","SMG","F2500"],["PSB AR Pistol 7.5",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F3000"],["PSB AR-15 Blackout",81,37,24,30,0.145,0,190,".300 Blackout","Rifle","F3300"],["PSB KP-9",48,22,14,35,0.13,0,170,"9mm","Rifle","F2700"],["PSR AK-47",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2800"],["PSR AK-V",48,22,14,35,0.13,0,170,"9mm","Rifle","F3100"],["PSR Dagger",48,22,14,15,0.145,0,150,"9mm","Pistol","F1700"],["PSR Dagger Drum",48,22,14,50,0.145,0,150,"9mm","Pistol","F1800"],["PSR Dagger Extended",48,22,14,33,0.145,0,150,"9mm","Pistol","F1300"],["PSR Dagger II",48,22,14,33,0.145,0,150,"9mm","Pistol","F1200"],["PSR Dagger Mk2",48,22,14,33,0.145,0,150,"9mm","Pistol","F900"],["PSR Dagger Poly80",48,22,14,33,0.145,0,150,"9mm","Pistol","F900"],["Pioneer Arms BFT-47",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3400"],["Polymer80 Block 17",48,22,14,17,0.145,0,150,"9mm","Pistol","F1300"],["Polymer80 PSF9",48,22,14,17,0.145,0,150,"9mm","Pistol","F800"],["Powerhouse Mlock 17",48,22,14,100,0.145,0,150,"9mm","Pistol","F3000"],["RAK-47",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2700"],["RBA 1911-A1 CS",62,28,18,6,0.145,0,165,".45 ACP","Pistol","F1400"],["RD-704",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3100"],["RIA VR80",29,13,8,9,0.3,0,90,"12 Gauge","Shotgun","F2500"],["Raider Zig P365",48,22,14,12,0.145,0,150,"9mm","Pistol","F2500"],["Remingten 11-87",29,13,8,4,0.3,0,90,"12 Gauge","Shotgun","F3000"],["Remingten 700",100,100,100,5,1.3,0,400,".308 Winchester","Bolt","F3200 H11500 C"],["Remingten 870",29,13,8,6,0.8,0,90,"12 Gauge","Shotgun","F3400 H7200 C"],["Remingten 870 Custom",29,13,8,6,0.8,0,90,"12 Gauge","Shotgun","F2500"],["Remingten 870 Express",29,13,8,4,0.8,0,90,"12 Gauge","Shotgun","F2200"],["Remingten 870 Fieldmaster",29,13,8,4,0.8,0,90,"12 Gauge","Shotgun","F2900"],["Remingten 870 TAC-14",29,13,8,4,0.8,0,90,"12 Gauge","Shotgun","F2500"],["Remingten R700",100,100,100,5,1.3,0,400,".308 Winchester","Bolt","F2200"],["Rugar 10/22",29,13,8,10,0.12,0,170,".22 LR","Rifle","F2800 H3600"],["Rugar 10/22 Custom",29,13,8,50,0.12,0,170,".22 LR","Rifle","F3500"],["Rugar LC Carbine",48,22,14,20,0.13,0,170,"5.7x28mm","Rifle","F2800"],["Rugar LC Charger",48,22,14,20,0.13,0,170,"5.7x28mm","Rifle","F3000"],["Rugar LCP",40,18,12,6,0.145,0,150,".380 ACP","Pistol","F1500 H3200"],["Rugar LCR",75,34,22,5,0.3,0,160,".357 Magnum","Revolver","F1500 D3000"],["Rugar MK IV",29,13,8,10,0.12,0,170,".22 LR","Pistol","F1000"],["Rugar P345",62,28,18,8,0.16,0,150,".45 ACP","Pistol","F1300"],["Rugar-57",48,22,14,20,0.145,0,150,"5.7x28mm","Pistol","F1400"],["Rugar-57 Drum",48,22,14,50,0.145,0,150,"5.7x28mm","Pistol","F1200"],["Ruger 10/22",29,13,8,10,0.12,0,170,".22 LR","Rifle","F3200"],["Ruger LC9",48,22,14,7,0.145,0,120,"9mm","Pistol","F800"],["Ruger LCP",40,18,12,6,0.145,0,150,".380 ACP","Pistol","F800"],["Ruger LCR",75,34,22,5,0.3,0,160,".357 Magnum","Revolver","F800 D3000"],["Ruger-57",48,22,14,20,0.145,0,150,"5.7x28mm","Pistol","F1500"],["STY 2011",48,22,14,17,0.145,0,150,"9mm","Pistol","F1000"],["SV .308 Pistol",100,55,36,50,0.145,0,190,"7.62x51mm NATO","Rifle","F2900"],["Sarsilmas SAR-9",48,22,14,17,0.145,0,150,"9mm","Pistol","F1500"],["Sawed-Off Double Barrel",29,13,8,2,0.25,0,70,"12 Gauge","Shotgun","F2800"],["Sayga-12",29,13,8,8,0.3,0,90,"12 Gauge","Shotgun","F3000"],["Sayga-12 Custom",29,13,8,8,0.3,0,90,"12 Gauge","Shotgun","F2700"],["Schmeiser Sturm 44",84,38,25,30,0.11,0,170,"7.92x33mm Kurz","Rifle","F3000"],["Sean's EDC",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F3100"],["Shockwave Saw",29,13,8,5,0.8,0,90,"12 Gauge","Shotgun","F2700"],["Shpagen Papasha 41",53,24,16,71,0.075,0,140,"7.62x25mm Tokarev","SMG","F3400"],["Sieg Sauer MPX",48,22,14,30,0.075,0,140,"9mm","SMG","F3300"],["Sieg Sauer P220",62,28,18,8,0.145,0,150,".45 ACP","Pistol","F1300"],["Sieg Sauer P226",48,22,14,15,0.145,0,150,"9mm","Pistol","F1300 H6400"],["Sieggre's Hellpup",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3300"],["Sieggre's WASR-10",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3100"],["Slam-Fire Pipe Shotgun",29,13,8,1,0.25,0,70,"12 Gauge","Shotgun","F3200"],["Smith & Weston 1911",62,28,18,8,0.16,0,150,".45 ACP","Pistol","F1400"],["Smith & Weston 500",100,60,39,5,0.3,0,160,".500 S&W Magnum","Revolver","F1600"],["Smith & Weston M&P Shield Plus",48,22,14,13,0.145,0,150,"9mm","Pistol","F1000"],["Smith & Weston M&P15",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F2900"],["Smith & Weston M&P9",48,22,14,17,0.145,0,150,"9mm","Pistol","F1100 H5600"],["Smith & Weston Model 19",75,34,22,6,0.3,0,160,".357 Magnum","Revolver","F1100 H4800 D3000"],["Smith & Weston SD9VE",48,22,14,16,0.145,0,155,"9mm","Pistol","F1200"],["Smith & Weston Shield",48,22,14,8,0.145,0,150,"9mm","Pistol","F1100 H4200"],["Smith & Weston Shield Plus",48,22,14,13,0.145,0,150,"9mm","Pistol","F1000"],["Springvale '03 Marksman",100,100,100,5,1.3,0,400,".30-06","Bolt","F2200"],["Springvale '03 Rifle",100,100,100,5,1.1,0,320,".30-06","Bolt","F2300"],["Springvale Armory Hellcat Pro",48,22,14,15,0.145,0,150,"9mm","Pistol","F1600"],["Springvale Armory XD FSP",59,27,18,12,0.145,0,170,".40 S&W","Pistol","F1700"],["Springvale Armory XD Mod.2",48,22,14,13,0.145,0,150,"9mm","Pistol","F1000"],["Springvale Garrand '36",100,60,39,8,0.22,0,260,".30-06","Rifle","F3300"],["Springvale Hellkat Pro",48,22,14,15,0.145,0,150,"9mm","Pistol","F1000"],["Springvale XDS",48,22,14,7,0.145,0,150,"9mm","Pistol","F1600"],["Stakkato 2011",48,22,14,17,0.145,0,150,"9mm","Pistol","F1700"],["Stakkato XC",48,22,14,17,0.145,0,150,"9mm","Pistol","F1000"],["Stakkato XC Custom",48,22,14,17,0.145,0,150,"9mm","Pistol","F1500"],["Steir AUG A1",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3100"],["Steir AUG A2",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3200"],["Steir AUG A3",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3300"],["Steir-Manlicher Straight-Pull 95",100,100,100,5,1.1,0,320,"8x56mmR","Bolt","F2300"],["Stenn Mark 2",48,22,14,32,0.075,0,140,"9mm","SMG","F2900"],["Stenn Mark 2 Silent",48,22,14,32,0.075,0,140,"9mm","SMG","F2600"],["Stenn Mark 3",48,22,14,32,0.075,0,140,"9mm","SMG","F2900"],["TTY Combat Master",48,22,14,21,0.145,0,150,"9mm","Pistol","F1200"],["TTY Gen-12",29,13,8,9,0.3,0,90,"12 Gauge","Shotgun","F2600"],["TTY Gen-12 Custom",29,13,8,20,0.3,0,90,"12 Gauge","Shotgun","F3100"],["Tauris 856",48,22,14,6,0.145,0,180,".38 Special","Revolver","F1200 D3000"],["Tauris G2C",48,22,14,12,0.145,0,150,"9mm","Pistol","F1500 H3800"],["Tauris G2C Black",48,22,14,12,0.145,0,150,"9mm","Pistol","F1700"],["Tauris G2C Drum",48,22,14,50,0.145,0,150,"9mm","Pistol","F1600"],["Tauris G2C II",48,22,14,12,0.145,0,150,"9mm","Pistol","F1600"],["Tauris G3",48,22,14,17,0.145,0,150,"9mm","Pistol","F800"],["Tauris Judge",79,36,23,5,0.3,0,160,".45 Colt","Revolver","F1600 H5000"],["Tauris Model 85",48,22,14,5,0.3,0,160,".38 Special","Revolver","F800 D3000"],["Tauris Model PT-24/7",48,22,14,17,0.145,0,150,"9mm","Pistol","F800"],["Tavoor TAR-21",75,34,22,30,0.095,0,195,"5.56x45mm","Rifle","F3200"],["Tek AB-10",48,22,14,20,0.13,0,170,"9mm","Pistol","F900"],["Tek AB-10 Combat",48,22,14,50,0.13,0,170,"9mm","Pistol","F1200"],["Tek-9",48,22,14,32,0.13,0,170,"9mm","Pistol","F900"],["Tek-9 Combat",48,22,14,50,0.13,0,170,"9mm","Pistol","F900"],["Thunderbird Custom",48,22,14,30,0.13,0,170,"9mm","Rifle","F3300"],["Tokarof Proto 27",53,24,16,25,0.075,0,140,"7.62x25mm Tokarev","SMG","F2300"],["Tokarof Samozar 38",100,58,38,10,0.22,0,260,"7.62x54mmR","Rifle","F3300"],["Tokarof Samozar 40",100,58,38,10,0.22,0,260,"7.62x54mmR","Rifle","F3400"],["Tokarof TT-33",53,24,16,8,0.145,0,150,"7.62x25mm Tokarev","Pistol","F1400"],["Tompson Trench Sweeper",62,28,18,30,0.075,0,140,".45 ACP","SMG","F3200"],["Tula AS VAL",86,39,25,20,0.1,0,150,"9x39mm","Rifle","F3500"],["Tula PB 6P9 Silent",44,20,13,8,0.14,0,140,"9x18mm Makarov","Pistol","F1300"],["Turnor Auto-Smelly",100,58,38,10,0.22,0,260,".303 British","Rifle","F3400"],["VSKA Drako",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3000"],["VSKA Drako Custom",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3400"],["VSKA Drako II",90,41,27,75,0.145,0,190,"7.62x39mm","Rifle","F3100"],["VSKA Drako TS",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2200"],["VZ-58 Pistol",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2800"],["VZ-58 Pistol Custom",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3300"],["Volkstrum VR-44",84,38,25,30,0.09,0,190,"7.92x33mm Kurz","Rifle","F2900"],["WASR-10",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2900"],["Walthers Officer 38",48,22,14,8,0.145,0,150,"9mm","Pistol","F900"],["Walthers P38",48,22,14,8,0.145,0,150,"9mm","Pistol","F1200"],["Walthers P99",48,22,14,15,0.145,0,150,"9mm","Pistol","F1300"],["Walthers PPK",33,15,10,7,0.145,0,150,".32 ACP","Pistol","F800"],["Walthers PPK/S",40,18,12,7,0.13,0,130,".380 ACP","Pistol","F900"],["Walthers Polizei",33,15,10,8,0.145,0,150,".32 ACP","Pistol","F1400"],["Walthers Selbst 41",100,60,39,10,0.22,0,260,"7.92x57mm Mauser","Rifle","F3000"],["Walthers Selbst 43",100,60,39,10,0.22,0,260,"7.92x57mm Mauser","Rifle","F3000"],["Walthers Selbst 43 Kurz",100,60,39,10,0.22,0,260,"7.92x57mm Mauser","Rifle","F2700"],["Webly Mark 6",62,28,18,6,0.3,0,160,".455 Webley","Revolver","F1400 D3000"],["Winchestor 1894",99,45,29,7,1.1,0,320,".30-30 Winchester","Bolt","F3000 H7400"],["Winchestor Para Carbine",66,30,20,15,0.145,0,190,".30 Carbine","Rifle","F2700"],["Winchestor War Carbine",66,30,20,15,0.145,0,190,".30 Carbine","Rifle","F2800"],["XTR-12",29,13,8,5,0.3,0,90,"12 Gauge","Shotgun","F2300"],["XTR-12 Custom",29,13,8,5,0.3,0,90,"12 Gauge","Shotgun","F2500"],["Yarygin MP-443 Grach",48,22,14,17,0.145,0,150,"9mm","Pistol","F1300"],["Zastova Arms Hellpup",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2300"],["Zastova Arms M70",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F3100"],["Zastova Arms ZPAP92",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2500"],["Zastova M70",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2300"],["Zastova ZPAP85",75,34,22,30,0.145,0,190,"5.56x45mm","Rifle","F2300"],["Zastova ZPAP92",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2300"],["Zastova ZPAP92 Custom",90,41,27,30,0.145,0,190,"7.62x39mm","Rifle","F2400"],["Zastova ZPAP92 Drum",90,41,27,75,0.145,0,190,"7.62x39mm","Rifle","F2800"],["Zig MCX Spear",81,37,24,30,0.095,0,180,".300 Blackout","Rifle","F3500"],["Zig MPX-K",48,22,14,30,0.13,0,170,"9mm","Rifle","F2900"],["Zig MPX-K Custom",48,22,14,50,0.13,0,170,"9mm","Rifle","F3000"],["Zig MPX-K II",48,22,14,30,0.13,0,170,"9mm","Rifle","F2800"],["Zig P220",62,28,18,8,0.145,0,150,".45 ACP","Pistol","F1000"],["Zig P226 Legion",48,22,14,15,0.145,0,150,"9mm","Pistol","F1500"],["Zig P229",48,22,14,15,0.145,0,150,"9mm","Pistol","F1000"],["Zig P229 Roni",48,22,14,15,0.13,0,170,"9mm","Rifle","F3400"],["Zig P320 Compact",48,22,14,15,0.145,0,150,"9mm","Pistol","F1400"],["Zig P320X",48,22,14,17,0.145,0,150,"9mm","Pistol","F1400"],["Zig P320X Extended",48,22,14,33,0.145,0,150,"9mm","Pistol","F1600"],["Zig P322",29,13,8,20,0.12,0,170,".22 LR","Pistol","F900"],["Zig P365",48,22,14,10,0.145,0,150,"9mm","Pistol","F1100"]];
+
+const ATT=[["Block Switch","Turns a pistol full auto","$900"],["Incognito Switch","Full auto, and harder to notice on the gun","$850"],["Binary Trigger","Fires when you pull and again when you let go","$650"],["FRT trigger","Makes a rifle shoot full auto. Only fits some rifles, 1 per restock","$2,000"],["Micro Conversion Kit","A stock to shoulder: steadier, less kick","$700"],["Foregrip (Sniper GP01G)","Way less kick when you aim","$220"],["Rubber Band","Less kick, tighter groups","$90"],["Pachmayr Grip","Rubber grip, less kick","$160"],["BeaverTail Grip","Sits higher in the hand, settles quicker between shots","$180"],["Infrared Beam","Laser lands where the round lands. L turns it on and off","$240"],["Dual Beam","Two lasers that land where the round lands. L turns them on and off","$260"],["Flashlight","Lights up what you point at. L turns it on and off","$140"],["WEAVER PK-06 Optic","Sight for aiming","$380"],["Block Frame","Frame for Block pistols","$350"],["6rd bullets","Ammo","$120"],["XD .40 12rd mag","Factory magazine for the Springvale XD .40","$150"]];
+
+const SRC={F:"Faction",H:"Hank's",D:"Dreadhead",P:"Printer",C:"Police"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const rpm=r=>Math.round(60/r);
+const where=t=>t.split(" ").map(x=>{const k=x[0],v=x.slice(1);if(k==="C")return"Police armory";if(k==="F")return"Faction "+Number(v).toLocaleString()+" pts";return SRC[k]+" $"+Number(v).toLocaleString()}).join(" · ");
+
+const KINDS=["All","Pistol","Revolver","SMG","Rifle","Shotgun","Bolt"];
+const KL={Bolt:"Bolt action"};
+let kind="All",sortK=0,sortDir=1;
+const kindsEl=document.getElementById("kinds");
+kindsEl.innerHTML=KINDS.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k==="All"}">${KL[k]||k}${k==="All"?"":" ("+G.filter(g=>g[9]===k).length+")"}</button>`).join("");
+const q=document.getElementById("q"),src=document.getElementById("src"),body=document.getElementById("gbody"),count=document.getElementById("count");
+
+function filtered(){
+  const s=q.value.trim().toLowerCase(),f=src.value;
+  return G.filter(g=>(kind==="All"||g[9]===kind)&&(!f||g[10].split(" ").some(x=>x[0]===f))&&(!s||g[0].toLowerCase().includes(s)||g[8].toLowerCase().includes(s)))
+    .sort((a,b)=>{let x=a[sortK],y=b[sortK];if(sortK===5){x=-x;y=-y}if(sortK===10){x=parseInt(x.slice(1))||0;y=parseInt(y.slice(1))||0}return(x>y?1:x<y?-1:0)*sortDir});
+}
+function draw(){
+  const rows=filtered();
+  count.textContent=rows.length+" of "+G.length+" guns";
+  body.innerHTML=rows.map(g=>`<tr data-n="${esc(g[0])}" tabindex="0"><td><b>${esc(g[0])}</b>${g[6]?' <span class="tag r">Auto</span>':""}</td><td>${esc(KL[g[9]]||g[9])}</td><td>${esc(g[8])}</td><td class="n">${g[1]}</td><td class="n">${g[2]}</td><td class="n">${g[3]}</td><td class="n">${g[4]}</td><td class="n">${rpm(g[5])}</td><td class="n">${g[7]}</td><td>${esc(where(g[10]))}</td></tr>`).join("");
+}
+kindsEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;kind=b.dataset.k;kindsEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+q.addEventListener("input",draw);src.addEventListener("change",draw);
+document.querySelectorAll("#gtable th").forEach(th=>{const go=()=>{const k=+th.dataset.k;if(sortK===k)sortDir=-sortDir;else{sortK=k;sortDir=(k>=1&&k<=7)?-1:1}document.querySelectorAll("#gtable th").forEach(x=>x.removeAttribute("aria-sort"));th.setAttribute("aria-sort",sortDir>0?"ascending":"descending");draw()};th.addEventListener("click",go);th.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+const pick=n=>{cgun.value=n;calc();location.hash="calculator"};
+body.addEventListener("click",e=>{const r=e.target.closest("tr");if(r)pick(r.dataset.n)});
+body.addEventListener("keydown",e=>{const r=e.target.closest("tr");if(r&&e.key==="Enter")pick(r.dataset.n)});
+addEventListener("claude:export",e=>e.detail.setRows("#gtable",G.map(g=>({Gun:g[0],Type:KL[g[9]]||g[9],Caliber:g[8],Head:g[1],Torso:g[2],Limbs:g[3],Mag:g[4],"Shots/min":rpm(g[5]),Auto:g[6]?"Yes":"No",Range:g[7],Where:where(g[10])}))));
+
+document.getElementById("abody").innerHTML=ATT.map(a=>`<tr><td><b>${esc(a[0])}</b></td><td>${esc(a[1])}</td><td class="n">${esc(a[2])}</td></tr>`).join("");
+
+const cgun=document.getElementById("cgun"),partEl=document.getElementById("part"),tissue=document.getElementById("tissue"),wood=document.getElementById("wood"),hpEl=document.getElementById("hp"),vest=document.getElementById("vest");
+document.getElementById("gunlist").innerHTML=G.map(g=>`<option value="${esc(g[0])}">`).join("");
+let part="torso";
+partEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;part=b.dataset.v;partEl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));calc()});
+[cgun,tissue,wood,hpEl,vest].forEach(el=>el.addEventListener("input",calc));
+function calc(){
+  const g=G.find(x=>x[0].toLowerCase()===cgun.value.trim().toLowerCase());
+  const nameEl=document.getElementById("rname"),sim=document.getElementById("sim"),note=document.getElementById("rnote");
+  if(!g){nameEl.textContent="Pick a gun from the list";["rdmg","rshots","rtime","rmag"].forEach(i=>document.getElementById(i).textContent="–");sim.innerHTML="";note.textContent="";return}
+  const base=part==="head"?g[1]*1.95:part==="torso"?g[2]*1.25:g[3]*1.15;
+  const pre=base*Math.pow(0.7,+wood.value)*(+tissue.value);
+  const maxHp=Math.max(1,Math.min(400,+hpEl.value||100));
+  let hp=maxHp,armor=(vest.checked&&part==="torso")?100:0,n=0;const log=[];let first=0;
+  while(hp>0&&n<200){let d=pre;if(armor>0){const stop=d*0.5;d-=stop;armor=Math.max(0,armor-stop*1.25)}const dealt=d*1.25;hp-=dealt;n++;if(n===1)first=dealt;if(log.length<12)log.push([Math.max(0,hp),armor])}
+  nameEl.textContent=g[0];
+  document.getElementById("rdmg").textContent=Math.round(first);
+  document.getElementById("rshots").textContent=n;
+  document.getElementById("rtime").textContent=(n<=1?0:(n-1)*g[5]).toFixed(2)+"s";
+  document.getElementById("rmag").textContent=g[4];
+  sim.innerHTML=log.map((r,i)=>`<div class="hp"><span>Hit ${i+1}</span><span class="t"><span class="v" style="display:block;width:${(r[0]/maxHp*100).toFixed(1)}%"></span></span><span>${Math.round(r[0])} hp</span></div>`).join("")+(n>12?`<p class="note">…${n-12} more hits</p>`:"");
+  const notes=[];
+  if(g[9]==="Shotgun")notes.push("Shotguns fire several pellets; these numbers are for one pellet, so a close blast does far more.");
+  if(vest.checked&&part!=="torso")notes.push("The vest only covers the torso, so it does nothing here.");
+  if(vest.checked&&part==="torso"&&armor<=0)notes.push("The vest broke during these hits.");
+  if(n>g[4])notes.push("That's more than one magazine.");
+  notes.push("1 hit in 10 is a graze that does a fifth of this.");
+  note.textContent=notes.join(" ");
+}
+calc();draw();
+
+const bars=(id,list,max)=>{document.getElementById(id).innerHTML=list.map(([l,v,t])=>`<div class="bar"><span>${esc(l)}</span><div><i style="width:${(v/max*100).toFixed(1)}%"></i><em>${esc(t)}</em></div></div>`).join("")};
+bars("melee",[["Kabar Knife",150,"$150"],["Bayonet",175,"$175"],["Baton",180,"$180"],["Bat",200,"$200"],["Sharp Long Knife",200,"$200"],["Cleaver",225,"$225"],["Rambo",300,"$300"],["Machete",350,"$350"],["Jungle Machete",375,"$375"],["Axe",400,"$400"],["Red Zombie Knife",450,"$450"],["Green Zombie Knife",450,"$450"],["Zombie Axe",550,"$550"],["Corpse Slicer",600,"$600"],["Samurai",750,"$750"]],750);
+bars("civ",[["Garbage collector",35,"$35 a dumpster"],["Electrician",30,"$30 a power box"],["Plumber",30,"$30 a leak"],["Construction",14,"$14 a board"],["Street cleaner",12,"$12 a litter pile"]],35);
+bars("cars",[["Honda Civic",9000,"$9,000"],["Ford Crown Victoria",10500,"$10,500"],["Nissan Altima",12500,"$12,500"],["Chevrolet Impala",14500,"$14,500"],["Infiniti G37",17500,"$17,500"],["Dodge Charger",22000,"$22,000"],["Dodge Charger Hellcat",32000,"$32,000"]],32000);
+
+const JOBS=[
+ ["Store clerk","Corner store","Grab boxes from the back and stock the marked shelves.","About $15 a box"],
+ ["Store stocker","Strip stores","Clock in with F at the time clock, grab boxes from the back and stock the marked shelves.","About $15 a box"],
+ ["Paper route","Paper route office","Take a stack of 6 and drop papers at the doors marked on your phone. Walk or drive.","$18 to $108 a paper, +$60 a route"],
+ ["Clothing store worker","Clothing store","Help customers pick their fit. Press F at the counter to apply and stay by it.","40% of your sales, 15% of coworkers'"],
+ ["Barber","Barber shop","Cut hair, line up beards and dye. Press F at the counter to apply.","40% of your cuts, 15% of coworkers'"],
+ ["Fried chicken cook","Cookout stand (moves each server)","Bread the chicken, fry it until golden and box it. 3 cooks at most.","$30 a box + half of every sale"],
+ ["Babos","Babos restaurant","Grill burgers, fry fries and pour sodas, then hand the order over. Up to 4 workers.","40% of the order you serve, 15% of others'"],
+ ["Paramedic","EMS station","Clock in at the locker, answer 911 medical calls, patch people up and revive the downed.","$400 a treatment, $650 a revive + shift pay"],
+ ["Police officer","Police department","Invite only: ask at the front desk. Patrol, answer 911 calls and lock people up. SWAT and Undercover at higher ranks.","$30 a minute on duty"],
+ ["Fight club fighter","Fight club","Stand on the mat to sign up and fight while the crowd bets.","A cut of the bets, more if you win"],
+ ["City jobs","City Jobs Center","Garbage, street cleaning, construction, electric and plumbing.","$12 to $35 a task"]];
+document.getElementById("jobgrid").innerHTML=JOBS.map(j=>`<div class="card"><h3>${esc(j[0])}</h3><p><span class="tag">${esc(j[1])}</span></p><p>${esc(j[2])}</p><p class="pay">${esc(j[3])}</p></div>`).join("");
+}
+</script>
+
+<script>
+{
+const PAGES=[["home", "Home", "Start"], ["guns", "Every gun", "Guns"], ["calculator", "Damage calculator", "Guns"], ["damage", "How damage works", "Guns"], ["attachments", "Attachments", "Guns"], ["where", "Where to get guns", "Guns"], ["vests", "Vests and health", "Guns"], ["jobs", "Jobs", "Money"], ["hustles", "Hustles", "Money"], ["heists", "Heists", "Money"], ["todo", "Things to do", "City"], ["court", "Court and jail", "City"], ["passes", "Game passes", "City"]];
+const content=document.getElementById("content"),side=document.getElementById("side"),menuBtn=document.getElementById("menuBtn");
+const pageEl=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+// home cards: one per page
+document.getElementById("homeCards").innerHTML=PAGES.filter(p=>p[0]!=="home").map(p=>{const el=pageEl(p[0]);const t=el?(el.querySelector("p")||{}).textContent||"":"";return `<a class="card" href="#${p[0]}" style="text-decoration:none;color:inherit"><span class="tag">${esc(p[2])}</span><h3>${esc(p[1])}</h3><p>${esc(t.slice(0,140))}${t.length>140?"…":""}</p></a>`}).join("");
+// pager at the end of each page
+PAGES.forEach((p,i)=>{const el=pageEl(p[0]);if(!el)return;const box=document.createElement("div");box.className="band pager";const pv=PAGES[i-1],nx=PAGES[i+1];box.innerHTML=(pv?`<a href="#${pv[0]}"><small>Previous</small>${esc(pv[1])}</a>`:"<span></span>")+(nx?`<a class="nx" href="#${nx[0]}"><small>Next</small>${esc(nx[1])}</a>`:"");el.appendChild(box)});
+function show(){
+  let id=decodeURIComponent(location.hash.slice(1))||"home";
+  let target=null;
+  if(!PAGES.some(p=>p[0]===id)){target=document.getElementById(id);const host=target&&target.closest(".content>section,.content>.page");id=host?host.id:"home"}
+  PAGES.forEach(p=>{const el=pageEl(p[0]);if(el)el.classList.toggle("show",p[0]===id)});
+  document.querySelectorAll(".side a.pg").forEach(a=>a.dataset.p===id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  const page=PAGES.find(p=>p[0]===id);document.title=(page&&id!=="home"?page[1]+" · ":"")+"Hood Roleplay Chicago wiki";
+  side.classList.remove("open");menuBtn&&menuBtn.setAttribute("aria-expanded","false");
+  if(target&&target.id!==id){target.scrollIntoView();target.classList.remove("flash");void target.offsetWidth;target.classList.add("flash")}else window.scrollTo(0,0);
+}
+addEventListener("hashchange",show);show();
+menuBtn&&menuBtn.addEventListener("click",()=>{const o=side.classList.toggle("open");menuBtn.setAttribute("aria-expanded",o)});
+// search: every card, table row and heading on every page
+let n=0;const INDEX=[];
+PAGES.forEach(p=>{const el=pageEl(p[0]);if(!el||p[0]==="home")return;
+  el.querySelectorAll(".card,tbody tr,h2,h3,.steps li").forEach(item=>{if(item.closest(".pager"))return;if(item.matches("h3")&&item.closest(".card"))return;if(!item.id)item.id="w"+(++n);
+    const title=(item.querySelector("h3,b,td")||item).textContent.trim();INDEX.push({id:item.id,page:p[1],title:title.slice(0,70),text:item.textContent.replace(/\s+/g," ").trim()})})});
+const wq=document.getElementById("wq"),res=document.getElementById("results");
+function search(){
+  const s=wq.value.trim().toLowerCase();
+  if(s.length<2){res.classList.remove("on");res.innerHTML="";return}
+  const words=s.split(/\s+/);
+  const hits=INDEX.map(x=>{const t=x.text.toLowerCase();if(!words.every(w=>t.includes(w)))return null;return [x,(x.title.toLowerCase().includes(words[0])?2:0)+(t.startsWith(words[0])?1:0)]}).filter(Boolean).sort((a,b)=>b[1]-a[1]).slice(0,25).map(h=>h[0]);
+  const mark=t=>{let o=esc(t);words.forEach(w=>{if(w)o=o.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"ig"),m=>"<mark>"+m+"</mark>")});return o};
+  res.innerHTML=hits.length?hits.map(h=>`<a href="#${h.id}"><small>${esc(h.page)}</small>${mark(h.title)}</a>`).join(""):"<p>Nothing found. Try another word.</p>";
+  res.classList.add("on");
+}
+wq.addEventListener("input",search);
+res.addEventListener("click",e=>{if(e.target.closest("a")&&location.hash===e.target.closest("a").getAttribute("href"))show()});
+addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement!==wq&&!/input|select|textarea/i.test(document.activeElement.tagName)){e.preventDefault();wq.focus()}});
+}
+</script>
+</body>
+</html>

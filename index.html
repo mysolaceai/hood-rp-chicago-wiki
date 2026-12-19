@@ -28,7 +28,10 @@ a{color:var(--blue)}
 nav.scroll{position:sticky;top:0;z-index:5;display:flex;gap:4px;padding:10px max(5vw,16px);background:#0b0c0ecc;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:10px 14px;border-radius:999px;min-height:44px;display:flex;align-items:center}
 nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--card)}
-.hero{position:relative;background:linear-gradient(#0a0c12,#1a1d29 70%,#111214);padding-top:clamp(24px,4vw,48px)}
+.hero{position:relative;background:linear-gradient(90deg,rgba(10,12,18,.55) 0%,rgba(10,12,18,.15) 50%,transparent 100%),linear-gradient(transparent 45%,rgba(17,18,20,.85) 85%,#111214),url(home-bg.jpg) center 22%/cover no-repeat,#0a0c12;padding-top:clamp(24px,4vw,48px);min-height:clamp(460px,82vh,820px);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(32px,5vw,64px)}
+.hero>svg{display:none!important}
+.hero .txt{width:100%;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+@media(max-width:600px){.hero{background:linear-gradient(rgba(10,12,18,.1) 30%,rgba(10,12,18,.8) 78%,#111214),url(home-bg.jpg) 42% 20%/cover no-repeat,#0a0c12}}
 .hero .txt{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);position:relative;z-index:1}
 .hero svg{display:block;width:100%;height:clamp(220px,40vw,420px);margin-top:-30px}
 .stars{display:flex;gap:10px;margin-bottom:14px}
